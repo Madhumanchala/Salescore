@@ -1,0 +1,9 @@
+package com.comunus.salesCore.model;
+
+import lombok.Data;
+
+@Data
+public class GetLeads {
+
+	private int userId;
+}
